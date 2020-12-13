@@ -1,0 +1,27 @@
+Options are one way you can customize your recipes. There are currently two option standards for recipes but more may be added in the future.
+
+
+# Test Options 
+These options are "tests" to determine if the user can craft the recipe. If any of the tests fail the user will not be able to craft the recipe and will give you them a failing message telling them which test was failed.
+
+The currently implemented tests are
+
+* Biome,
+* Permission,
+* and World checks.
+
+In the future there will be a cooldown test so you can have cooldowns for when that recipe can be crafted again.
+
+# Success Options
+These options are called when the user has successfully crafted the item and you want something to trigger based on that.
+
+Currently implemented success options are
+
+* Potion effects
+* and sound playing
+
+In the future there will be
+
+* Command execution
+* Message sending
+* particle summoning
