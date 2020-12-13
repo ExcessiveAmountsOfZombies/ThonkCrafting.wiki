@@ -25,3 +25,6 @@ In the future there will be
 * Command execution
 * Message sending
 * particle summoning
+
+## Test Options JSON
+Below is how you would add the test options to your recipe
