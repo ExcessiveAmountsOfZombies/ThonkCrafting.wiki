@@ -32,7 +32,7 @@ This is an example recipe for adding options to thonkcrafting serialized recipes
 ```json
 {
   "type": "thonkcrafting:shaped_recipe",
-  "comment_ignore": " ^ Is our recipe serializer, minecraft: based serializers don't have options."
+  "comment_ignore": " ^ Is our recipe serializer, minecraft: based serializers don't have options.",
   "group": "boat",
   "pattern": [
     "000",
@@ -46,9 +46,12 @@ This is an example recipe for adding options to thonkcrafting serialized recipes
   },
   "options": [ # our options array
     {
-      "type": "thonkcrafting:world_check", #type of option, list can be found above
-      "fail-message": "I failed", # our message when the option fails its test
-      "world-to-check": "world" # which world we'd like to make sure the player is in
+      "type": "thonkcrafting:world_check",
+      "comment_ignore": "^ the type of test we will perform",
+      "fail-message": "I failed",
+      "comment_ignore": "^ The message that will be sent to the player if it fails",
+      "world-to-check": "world" 
+      "comment_ignore": "which world we'd like to make sure the player is in"
     },
     {
       "type": "thonkcrafting:permission_check",
