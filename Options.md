@@ -29,9 +29,9 @@ In the future there will be
 ## Test Options JSON
 This is an example recipe for adding options to thonkcrafting serialized recipes. This will not work if you use the default minecraft recipe serializers
 
-```json
+`json
 {
-  "type": "thonkcrafting:shaped_recipe",
+  "type": "thonkcrafting:shaped_recipe", # Custom Serializer, Doesn't work with minecraft: serializers
   "group": "boat",
   "pattern": [
     "000",
@@ -43,11 +43,11 @@ This is an example recipe for adding options to thonkcrafting serialized recipes
       "item": "minecraft:acacia_planks"
     }
   },
-  "options": [
+  "options": [ # our options array
     {
-      "type": "thonkcrafting:world_check",
-      "fail-message": "I failed",
-      "world-to-check": "world"
+      "type": "thonkcrafting:world_check", #type of option, list can be found above
+      "fail-message": "I failed", # our message when the option fails its test
+      "world-to-check": "world" # which world we'd like to make sure the player is in
     },
     {
       "type": "thonkcrafting:permission_check",
@@ -58,4 +58,4 @@ This is an example recipe for adding options to thonkcrafting serialized recipes
   "result": {
     "item": "minecraft:acacia_boat"
   }
-}```
+}`
