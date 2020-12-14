@@ -6,9 +6,9 @@ These options are "tests" to determine if the user can craft the recipe. If any 
 
 The currently implemented tests are
 
-* Biome,
-* Permission,
-* and World checks.
+* Biome, `thonkcrafting:biome_check`
+* Permission, `thonkcrafting:permission_check`
+* and World checks. `thonkcrafting:world_check`
 
 In the future there will be a cooldown test so you can have cooldowns for when that recipe can be crafted again.
 
@@ -17,8 +17,8 @@ These options are called when the user has successfully crafted the item and you
 
 Currently implemented success options are
 
-* Potion effects
-* and sound playing
+* Potion effects, `thonkcrafting:apply_potion`
+* and sound playing, `thonkcrafting:play_sound`
 
 In the future there will be
 
