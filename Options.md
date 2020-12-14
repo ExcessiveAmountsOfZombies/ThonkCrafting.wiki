@@ -29,7 +29,8 @@ In the future there will be
 ## Test Options JSON
 This is an example recipe for adding options to thonkcrafting serialized recipes. This will not work if you use the default minecraft recipe serializers
 
-`{
+```json
+{
   "type": "thonkcrafting:shaped_recipe",
   "group": "boat",
   "pattern": [
@@ -57,4 +58,4 @@ This is an example recipe for adding options to thonkcrafting serialized recipes
   "result": {
     "item": "minecraft:acacia_boat"
   }
-}`
+}```
