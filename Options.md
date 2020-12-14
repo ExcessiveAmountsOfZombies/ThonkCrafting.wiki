@@ -44,7 +44,6 @@ This is an example recipe for adding options to thonkcrafting serialized recipes
       "item": "minecraft:acacia_planks"
     }
   },
-  "comment_ignore": "below is our options array, you'd add one of the arrays with as many test objects as you want in the array
   "options": [
     {
       "type": "thonkcrafting:world_check",
