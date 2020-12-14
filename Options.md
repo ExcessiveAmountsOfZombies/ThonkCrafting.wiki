@@ -31,7 +31,8 @@ This is an example recipe for adding options to thonkcrafting serialized recipes
 
 ```json
 {
-  "type": "thonkcrafting:shaped_recipe", # Custom Serializer, Doesn't work with minecraft: serializers
+  "type": "thonkcrafting:shaped_recipe",
+  "comment_ignore": " ^ Is our recipe serializer, minecraft: based serializers don't have options."
   "group": "boat",
   "pattern": [
     "000",
