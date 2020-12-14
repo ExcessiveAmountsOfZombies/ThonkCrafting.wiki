@@ -27,4 +27,34 @@ In the future there will be
 * particle summoning
 
 ## Test Options JSON
-Below is how you would add the test options to your recipe
+This is an example recipe for adding options to thonkcrafting serialized recipes. This will not work if you use the default minecraft recipe serializers
+
+`{
+  "type": "thonkcrafting:shaped_recipe",
+  "group": "boat",
+  "pattern": [
+    "000",
+    "000",
+    "000"
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:acacia_planks"
+    }
+  },
+  "options": [
+    {
+      "type": "thonkcrafting:world_check",
+      "fail-message": "I failed",
+      "world-to-check": "world"
+    },
+    {
+      "type": "thonkcrafting:permission_check",
+      "fail-message": "You do not have permission to do this.",
+      "permission": "you.permission"
+    }
+  ],
+  "result": {
+    "item": "minecraft:acacia_boat"
+  }
+}`
