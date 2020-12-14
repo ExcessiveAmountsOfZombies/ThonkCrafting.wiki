@@ -44,13 +44,14 @@ This is an example recipe for adding options to thonkcrafting serialized recipes
       "item": "minecraft:acacia_planks"
     }
   },
-  "options": [ # our options array
+  "comment_ignore": "below is our options array, you'd add one of the arrays with as many test objects as you want in the array
+  "options": [
     {
       "type": "thonkcrafting:world_check",
       "comment_ignore": "^ the type of test we will perform",
       "fail-message": "I failed",
       "comment_ignore": "^ The message that will be sent to the player if it fails",
-      "world-to-check": "world" 
+      "world-to-check": "world",
       "comment_ignore": "which world we'd like to make sure the player is in"
     },
     {
